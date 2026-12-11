@@ -1040,6 +1040,40 @@ html[data-theme="light"] .door {
   text-underline-offset: 0.2em;
 }
 
+/* LM-RATHOR-ART: cards in the row share one height. */
+.xlinks > li {
+  display: flex;
+}
+
+.xlinks > li > .xcard {
+  flex: 1 1 auto;
+}
+
+/* LM-RATHOR-ART: the Rathor.ai card shows the whole Canon v3.4 guardian art (no text over it).
+   Art sits on top at its own 16:9 shape; the words sit below on a dark panel. */
+.xcard-rathor {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  background: #0b0818;
+}
+
+.xcard-rathor .xcard-art {
+  position: relative;
+  inset: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.6rem 0.6rem 0 0;
+}
+
+.xcard-rathor .xcard-scrim {
+  display: none;
+}
+
+.xcard-rathor .xcard-copy {
+  padding: 0.9rem 1rem 1.05rem;
+  background: #0b0818;
+}
+
 .xcard:hover .xcard-art img,
 .xcard:focus-visible .xcard-art img {
   transform: scale(1.04);
