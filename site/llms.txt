@@ -17,7 +17,9 @@
 - The Powrush universe holds many worlds and peoples. Five peoples are written here. Landings include Sanctuary, Heartwood, Threshold, and the Depths, and that list is not closed. The yard is one well you can walk.
 - Walk a living climate. Harvest with mercy. Learn a resource-based economy by playing it. It’s a lesson, not a wage.
 - From the studio behind Powrush: https://acitygames.com (Autonomicity Games Inc., the company site) and https://rathor.ai (the AI system site).
-- AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros.
+- RATHOR.AI™: Living Thunder comics: Issue 1 is in production. Comics page: https://rathor.ai/comics.html
+- RATHOR.AI™ governance and audit monorepo (Rathorai), public and source-available under AG-SML v1.2: https://github.com/Eternally-Thriving-Grandmasterism/Rathorai
+- AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros.
 
 ## Peoples & leaders
 
